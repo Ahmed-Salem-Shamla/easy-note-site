@@ -122,7 +122,7 @@ export default {
   'contact.title': 'Want an app like Easy Note?',
   'contact.lead': 'Easy Note is built and working. Get in touch to talk about a simple, private app for your idea or business.',
   'contact.email': 'Email',
-  'contact.phone': 'Phone',
+  'contact.whatsapp': 'WhatsApp',
 
   'footer.map': 'Site map',
   'footer.by': 'Built by',

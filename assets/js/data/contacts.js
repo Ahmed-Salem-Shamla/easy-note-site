@@ -6,9 +6,10 @@ export const CONTACTS = [
     href: 'mailto:ahmed.salem.shamla@gmail.com',
   },
   {
-    labelKey: 'contact.phone',
-    text: '+970 595 33 2854',
-    href: 'tel:+970595332854',
+    labelKey: 'contact.whatsapp',
+    text: '+970 595 332 854',
+    href: 'https://wa.me/970595332854',
+    external: true,
   },
   {
     label: 'GitHub',
