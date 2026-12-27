@@ -2,3 +2,6 @@ dist/
 node_modules/
 # Raw PNG screenshots: tools/prepare-screenshots.py turns them into assets/images
 shots/
+
+# Raw phone screenshots kept next to the project
+mobile-images/
