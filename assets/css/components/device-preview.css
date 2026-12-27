@@ -1,0 +1,40 @@
+/* Devices: the phone in use stands in front, the others step back */
+.devices {
+  position: relative;
+  padding-block: 1.5rem 2.5rem;
+}
+.device {
+  overflow: hidden;
+  box-shadow: var(--shadow-device);
+  transition: filter var(--ease), transform var(--ease);
+}
+.device:not(.is-active) { filter: brightness(0.82); }
+
+.device--phone {
+  border: 0.375rem solid #0b1a2e;
+  border-radius: 1.5rem;
+  background: #0b1a2e;
+}
+.device--phone img { border-radius: 1.125rem; }
+.device--phone.is-active { transform: translateY(-0.75rem); }
+
+/* The middle phone sets the height; the side phones sit behind it */
+.device--phone-main {
+  position: relative;
+  z-index: 1;
+  width: 40%;
+  margin-inline: auto;
+}
+.device--phone-start,
+.device--phone-end {
+  position: absolute;
+  inset-block-end: 2.5rem;
+  width: 30%;
+}
+.device--phone-start { inset-inline-start: 2%; }
+.device--phone-end { inset-inline-end: 2%; }
+
+@media (max-width: 40rem) {
+  .device--phone { border-width: 0.25rem; border-radius: 1rem; }
+  .device--phone img { border-radius: 0.75rem; }
+}

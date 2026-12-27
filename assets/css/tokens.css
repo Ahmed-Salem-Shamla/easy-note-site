@@ -1,0 +1,49 @@
+/*
+ * Design tokens. Colors come from the product: blue from the app's top bar,
+ * amber from its favorite star.
+ *
+ * light-dark(a, b) picks a value from color-scheme, so every color holds both
+ * themes in one place. With no data-theme, the page follows the device.
+ */
+:root {
+  color-scheme: light dark;
+
+  --ground: light-dark(#ffffff, #0d1826);
+  --ground-tinted: light-dark(#eaf3fd, #132235);
+  --surface: light-dark(#ffffff, #1b2e45);
+  --ink: light-dark(#0f2136, #eef5fd);
+  --ink-soft: light-dark(#4a5b70, #a9bdd4);
+  --line: light-dark(#c9ddf2, #2c4562);
+  --brand: light-dark(#1565c0, #8cc4f8);
+
+  /* Solid blue areas: hero, contact */
+  --field: light-dark(#1976d2, #0f4f94);
+  --field-raised: light-dark(#1565c0, #155ba8);
+  --on-field: #ffffff;
+  --on-field-soft: #dcecfc;
+  --on-field-line: rgb(255 255 255 / 0.32);
+
+  --accent: #ffc23a;
+  --on-accent: #0f2136;
+
+  --font-display: "Alexandria", "Segoe UI", Tahoma, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+
+  --text-sm: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(1.75rem, 1.3rem + 1.9vw, 2.625rem);
+  --text-hero: clamp(2.25rem, 1.5rem + 2.4vw, 3.5rem);
+
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-space: clamp(4rem, 9vw, 7.5rem);
+  --header-height: 4.25rem;
+
+  --radius-sm: 0.5rem;
+  --radius-lg: 1.25rem;
+  --shadow-device: 0 1.5rem 3.5rem rgb(6 30 60 / 0.42);
+  --ease: 220ms cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
